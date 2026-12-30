@@ -1,0 +1,25 @@
+[project]
+name = "batterybid"
+version = "0.1.0"
+description = "Plans a battery's day-ahead charge and discharge from past prices, and measures it against perfect foresight and a fixed-hours rule."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Ahmad Kashif" }]
+dependencies = ["tzdata>=2024.1"]
+
+[project.scripts]
+batterybid = "batterybid.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "scipy>=1.14"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/batterybid"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

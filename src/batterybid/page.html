@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>batterybid: plan a battery without knowing tomorrow's prices</title>
+<style>
+:root{--ink:#14231f;--soft:#52635d;--rule:#d9e0dc;--page:#edf1ee;--card:#fff;--buy:#2a78d6;--sell:#d9622b;--level:#b9cbc2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 "Avenir Next","Segoe UI",system-ui,sans-serif}
+main{max-width:1040px;margin:0 auto;padding:36px 20px 48px}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.08;letter-spacing:-.025em;margin:0 0 12px;max-width:19ch}
+h2{font-size:21px;letter-spacing:-.01em;margin:0 0 4px}
+p{margin:0;max-width:66ch}.soft{color:var(--soft)}
+section{background:var(--card);border-radius:14px;padding:22px;margin-top:24px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+button{font:inherit;font-size:14px;color:var(--ink);background:none;border:1px solid var(--rule);border-radius:8px;padding:8px 12px;cursor:pointer;min-height:40px}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+button:focus-visible,svg:focus-visible{outline:3px solid var(--buy);outline-offset:2px}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:16px}
+.score button{text-align:left;padding:12px 14px}
+.score b{display:block;font-size:clamp(18px,3.4vw,27px);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:18px;font-size:14px;color:var(--soft)}
+.key i{display:inline-block;width:18px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+svg{display:block;width:100%;height:auto;margin-top:6px;overflow:visible}
+svg text{font:12px "Avenir Next","Segoe UI",system-ui,sans-serif;fill:var(--soft)}
+#tip{min-height:48px;margin-top:8px;font-size:14px;font-variant-numeric:tabular-nums}
+.bars{margin-top:16px;display:grid;gap:18px}
+.bar{display:grid;grid-template-columns:150px 1fr 54px;gap:4px 12px;align-items:center;font-size:14px}
+.bar .track{height:14px;background:var(--page);border-radius:4px}
+.bar i{display:block;height:100%;border-radius:4px;background:#9fb0a8}.bar i.me{background:#1b7f5c}
+.bar b{text-align:right;font-variant-numeric:tabular-nums}
+.bar h3{grid-column:1/-1;font-size:15px;margin:0}
+details{margin-top:18px}summary{cursor:pointer}
+.scroll{overflow-x:auto}table{border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;margin-top:8px;min-width:460px;width:100%}
+th,td{text-align:right;padding:5px 10px;border-bottom:1px solid var(--rule)}th:first-child,td:first-child{text-align:left}
+footer{margin-top:24px;font-size:14px;color:var(--soft)}
+@media(max-width:560px){main{padding:24px 12px}section{padding:16px 12px}.bar{grid-template-columns:106px 1fr 48px}.score button{padding:10px 8px;font-size:12.5px}}
+</style>
+</head>
+<body><main>
+<h1>Buy the cheap hours before you know which they are</h1>
+<p class="soft" id="lead"></p>
+<section aria-labelledby="w">
+<h2 id="w">See it work: one week of made-up prices</h2>
+<p class="soft">Pick a day, then a method. The planner sees only the dashed line. The solid line is the price that came next. These prices are synthetic, written by a script; the results below use real ones.</p>
+<div class="row" id="days"></div>
+<div class="score" id="score"></div>
+<div class="key"><span><i style="background:var(--ink);height:3px;vertical-align:4px"></i>Actual price</span><span><i style="height:0;border-top:2px dashed var(--soft);border-radius:0;vertical-align:4px"></i>Forecast</span><span><i style="background:var(--buy)"></i>Buying</span><span><i style="background:var(--sell)"></i>Selling</span><span><i style="background:var(--level)"></i>Energy stored</span></div>
+<svg id="chart" tabindex="0" role="img"></svg>
+<div id="tip" aria-live="polite"></div>
+</section>
+<section aria-labelledby="m">
+<h2 id="m">Real prices: share of the best possible profit</h2>
+<p class="soft" id="span"></p>
+<div class="bars" id="bars"></div>
+<details><summary>Profit by month, in thousands of dollars</summary><div class="scroll" id="table"></div></details>
+</section>
+<footer>The week above is made up. The backtest figures are our own, worked out from day-ahead prices credited to the California ISO (OASIS). The battery is an example: 100 MW, 400 MWh, 85% efficient, one cycle a day, with an assumed wear cost of $20 per MWh sold. Not trading advice.</footer>
+</main>
+<script>
+const D=/*DATA*/null;
+const $=i=>document.getElementById(i),names={planner:"Planner",fixed:"Fixed hours",perfect:"Perfect foresight"};
+const money=x=>(x<0?"-$":"$")+Math.abs(x).toLocaleString("en-US"),pc=x=>(100*x).toFixed(1)+"%",hub=h=>h.includes("SP15")?"Southern California (SP15)":"Northern California (NP15)";
+let day=0,how="planner",mark=null;
+const cases=Object.entries(D.main),here=D.main[D.hub];
+$("lead").textContent=`A grid battery earns money by charging when power is cheap and selling when it is dear. But the plan is due the day before. Over ${here.days} later days of real Southern California prices, this planner earned ${pc(here.capture.planner)} of what perfect foresight would have. Trading the same hours every day earned ${pc(here.capture.fixed)}. The forecast itself adds little: just reusing yesterday's prices earned ${pc(here.capture.yesterday)}.`;
+$("span").textContent=`${here.first} to ${here.last}, after wear cost, on California ISO day-ahead prices. Settings were chosen on earlier months only.`;
+$("days").innerHTML=D.week.map((d,i)=>`<button data-d="${i}">${d.day}</button>`).join("");
+$("bars").innerHTML=cases.map(([h,c])=>`<div class="bar"><h3>${hub(h)}</h3>`+[["planner","Planner"],["yesterday","Copy yesterday"],["fixed_skip","Fixed, can skip"],["fixed","Fixed hours"]].map(([k,n])=>`<span>${n}</span><span class="track"><i class="${k=="planner"?"me":""}" style="width:${100*c.capture[k]}%"></i></span><b>${pc(c.capture[k])}</b>`).join("")+"</div>").join("");
+$("table").innerHTML=cases.map(([h,c])=>`<table><caption style="text-align:left;padding-top:12px">${hub(h)}</caption><tr><th>Month<th>Planner<th>Copy yesterday<th>Fixed, can skip<th>Fixed hours<th>Perfect</tr>`+Object.entries(c.monthly_dollars).map(([m,v])=>`<tr><td>${m}`+["planner","yesterday","fixed_skip","fixed","perfect"].map(k=>`<td>${Math.round(v[k]/1000).toLocaleString("en-US")}`).join("")).join("")+"</table>").join("");
+function draw(){
+ const d=D.week[day],p=d.plans[how],n=d.hours.length;
+ document.querySelectorAll("#days button").forEach((b,i)=>b.setAttribute("aria-pressed",i==day));
+ $("score").innerHTML=Object.keys(names).map(k=>`<button data-k="${k}" aria-pressed="${k==how}">${names[k]}<b>${money(d.plans[k].profit)}</b></button>`).join("");
+ const small=innerWidth<620,W=small?360:980,L=38,R=6,T=22,H=small?200:250,G=30,S=small?70:80,x=i=>L+(W-L-R)*i/n,bw=(W-L-R)/n;
+ const all=d.actual.concat(d.forecast,0),step=Math.max(...all)-Math.min(...all)>120?50:20,lo=Math.floor(Math.min(...all)/step)*step,hi=Math.ceil(Math.max(...all)/step)*step,y=v=>T+H*(hi-v)/(hi-lo),by=T+H+G;
+ let s=`<text x="0" y="12">$ per MWh</text>`;
+ for(let v=lo;v<=hi;v+=step)s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="${v?"#e6ebe8":"#aebbb5"}"/><text x="${L-6}" y="${y(v)+4}" text-anchor="end">${v}</text>`;
+ for(let i=0;i<n;i++){const b=p.buy[i],q=p.sell[i];if(b||q){const f=Math.max(b,q)/100;s+=`<rect x="${x(i)+1}" y="${T}" width="${bw-2}" height="${H}" fill="${b?"var(--buy)":"var(--sell)"}" opacity="${.1+.16*f}"/><rect x="${x(i)+1}" y="${T+H-5}" width="${bw-2}" height="5" fill="${b?"var(--buy)":"var(--sell)"}"/>`}}
+ const line=a=>a.map((v,i)=>`${i?"L":"M"}${x(i)+bw/2} ${y(v)}`).join("");
+ s+=`<path d="${line(d.forecast)}" fill="none" stroke="#52635d" stroke-width="2" stroke-dasharray="5 4"/><path d="${line(d.actual)}" fill="none" stroke="#14231f" stroke-width="2" stroke-linejoin="round"/>`;
+ s+=`<text x="0" y="${by-6}">MWh stored at the end of each hour</text>`;
+ p.stored.forEach((e,i)=>{const h=S*e/400;if(h>.5)s+=`<rect x="${x(i)+1}" y="${by+S-h}" width="${bw-2}" height="${h}" rx="2" fill="#b9cbc2"/>`});
+ s+=`<line x1="${L}" x2="${W-R}" y1="${by+S}" y2="${by+S}" stroke="#aebbb5"/>`;
+ d.hours.forEach((h,i)=>{if(h%(small?6:3)==0)s+=`<text x="${x(i)+bw/2}" y="${by+S+18}" text-anchor="middle">${String(h).padStart(2,"0")}:00</text>`});
+ if(mark!=null&&mark<n)s+=`<line x1="${x(mark)+bw/2}" x2="${x(mark)+bw/2}" y1="${T}" y2="${by+S}" stroke="#14231f" stroke-width="1"/><circle cx="${x(mark)+bw/2}" cy="${y(d.actual[mark])}" r="4.5" fill="#14231f" stroke="#fff" stroke-width="2"/>`;
+ const c=$("chart");c.setAttribute("viewBox",`0 0 ${W} ${by+S+24}`);c.setAttribute("aria-label",`${d.day}, ${names[how]}: prices, trades and stored energy by hour. Use left and right arrow keys to read hours.`);c.innerHTML=s;c._at=e=>{const r=c.getBoundingClientRect();return Math.max(0,Math.min(n-1,Math.floor(((e.clientX-r.left)*W/r.width-L)/bw)))};
+ if(mark!=null&&mark<n){const i=mark;$("tip").textContent=`${String(d.hours[i]).padStart(2,"0")}:00  Actual $${d.actual[i].toFixed(2)}, forecast $${d.forecast[i].toFixed(2)}. ${p.buy[i]?`Buys ${p.buy[i]} MWh. `:p.sell[i]?`Sells ${p.sell[i]} MWh. `:"Waits. "}Stored: ${p.stored[i]} MWh.`}else $("tip").textContent="Point at an hour, or tap it, to read the numbers.";
+}
+$("days").onclick=e=>{const b=e.target.closest("button");if(b){day=+b.dataset.d;draw()}};
+$("score").onclick=e=>{const b=e.target.closest("button");if(b){how=b.dataset.k;draw();document.querySelector(`[data-k=${how}]`).focus()}};
+$("chart").onpointermove=$("chart").onpointerdown=e=>{const i=$("chart")._at(e);if(i!==mark){mark=i;draw()}};
+$("chart").onpointerleave=()=>{mark=null;draw()};
+$("chart").onkeydown=e=>{const n=D.week[day].hours.length,s={ArrowRight:1,ArrowLeft:-1}[e.key];if(s){e.preventDefault();mark=mark==null?0:(mark+s+n)%n;draw()}};
+addEventListener("resize",draw);draw();
+</script></body></html>

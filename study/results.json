@@ -1,0 +1,2695 @@
+{
+ "tune_end": "2024-10-31",
+ "cases": {
+  "main": {
+   "TH_NP15_GEN-APND": {
+    "battery": {
+     "power_mw": 100.0,
+     "energy_mwh": 400.0,
+     "efficiency": 0.85,
+     "wear": 20.0,
+     "cycles_per_day": 1.0
+    },
+    "setting": {
+     "half_life": 1,
+     "weekend": 1.0,
+     "margin": 0.0
+    },
+    "fixed_hours": [
+     10,
+     18
+    ],
+    "tuning_days": 369,
+    "skipped_days": 0,
+    "days": 760,
+    "first": "2024-11-01",
+    "last": "2026-11-30",
+    "dollars": {
+     "planner": 1682017,
+     "yesterday": 1667521,
+     "fixed_skip": 1412925,
+     "fixed": 175781,
+     "perfect": 2233365
+    },
+    "capture": {
+     "planner": 0.7531,
+     "yesterday": 0.7466,
+     "fixed_skip": 0.6326,
+     "fixed": 0.0787,
+     "perfect": 1.0
+    },
+    "capture_interval": {
+     "planner": [
+      0.6802,
+      0.8063
+     ],
+     "yesterday": [
+      0.6739,
+      0.8009
+     ],
+     "fixed_skip": [
+      0.5513,
+      0.6952
+     ],
+     "fixed": [
+      -0.2679,
+      0.3184
+     ]
+    },
+    "planner_lead_interval": {
+     "yesterday": [
+      -0.0174,
+      0.032
+     ],
+     "fixed_skip": [
+      0.0829,
+      0.1622
+     ],
+     "fixed": [
+      0.4666,
+      0.9743
+     ]
+    },
+    "losing_days": {
+     "planner": 118,
+     "yesterday": 116,
+     "fixed_skip": 80,
+     "fixed": 387,
+     "perfect": 0
+    },
+    "idle_days": {
+     "planner": 269,
+     "yesterday": 276,
+     "fixed_skip": 387,
+     "fixed": 0,
+     "perfect": 276
+    },
+    "cycles_per_day": {
+     "planner": 0.512,
+     "yesterday": 0.509,
+     "fixed_skip": 0.491,
+     "fixed": 1.0,
+     "perfect": 0.509
+    },
+    "forecast_mean_abs_error": 5.84,
+    "monthly_dollars": {
+     "2024-11": {
+      "planner": -1040,
+      "yesterday": -3964,
+      "fixed_skip": -2351,
+      "fixed": -135992,
+      "perfect": 7085
+     },
+     "2024-12": {
+      "planner": -331,
+      "yesterday": -580,
+      "fixed_skip": 0,
+      "fixed": -173837,
+      "perfect": 454
+     },
+     "2025-01": {
+      "planner": 60146,
+      "yesterday": 51072,
+      "fixed_skip": 38218,
+      "fixed": 21348,
+      "perfect": 78304
+     },
+     "2025-02": {
+      "planner": 138370,
+      "yesterday": 118069,
+      "fixed_skip": 97472,
+      "fixed": 105239,
+      "perfect": 178697
+     },
+     "2025-03": {
+      "planner": 279147,
+      "yesterday": 260666,
+      "fixed_skip": 221382,
+      "fixed": 245077,
+      "perfect": 312749
+     },
+     "2025-04": {
+      "planner": 276549,
+      "yesterday": 275345,
+      "fixed_skip": 255324,
+      "fixed": 255324,
+      "perfect": 281312
+     },
+     "2025-05": {
+      "planner": 179489,
+      "yesterday": 176075,
+      "fixed_skip": 172574,
+      "fixed": 175378,
+      "perfect": 189850
+     },
+     "2025-06": {
+      "planner": 77879,
+      "yesterday": 78516,
+      "fixed_skip": 68088,
+      "fixed": 72744,
+      "perfect": 99928
+     },
+     "2025-07": {
+      "planner": 23391,
+      "yesterday": 24492,
+      "fixed_skip": 12708,
+      "fixed": -25419,
+      "perfect": 40274
+     },
+     "2025-08": {
+      "planner": 21929,
+      "yesterday": 20049,
+      "fixed_skip": -1847,
+      "fixed": -19486,
+      "perfect": 41547
+     },
+     "2025-09": {
+      "planner": 14616,
+      "yesterday": 16065,
+      "fixed_skip": 2206,
+      "fixed": -49432,
+      "perfect": 42572
+     },
+     "2025-10": {
+      "planner": 2631,
+      "yesterday": 10385,
+      "fixed_skip": 2816,
+      "fixed": -74555,
+      "perfect": 29774
+     },
+     "2025-11": {
+      "planner": -3147,
+      "yesterday": -1004,
+      "fixed_skip": -3270,
+      "fixed": -179728,
+      "perfect": 11744
+     },
+     "2025-12": {
+      "planner": -5338,
+      "yesterday": -681,
+      "fixed_skip": 2041,
+      "fixed": -180969,
+      "perfect": 9579
+     },
+     "2026-01": {
+      "planner": 17290,
+      "yesterday": 19984,
+      "fixed_skip": 9047,
+      "fixed": -48926,
+      "perfect": 39862
+     },
+     "2026-02": {
+      "planner": -11018,
+      "yesterday": -3853,
+      "fixed_skip": -9627,
+      "fixed": -75398,
+      "perfect": 31392
+     },
+     "2026-03": {
+      "planner": 158749,
+      "yesterday": 161377,
+      "fixed_skip": 155443,
+      "fixed": 154480,
+      "perfect": 185832
+     },
+     "2026-04": {
+      "planner": 59382,
+      "yesterday": 69106,
+      "fixed_skip": 54086,
+      "fixed": 44869,
+      "perfect": 96508
+     },
+     "2026-05": {
+      "planner": 44778,
+      "yesterday": 52420,
+      "fixed_skip": 48833,
+      "fixed": 34393,
+      "perfect": 75330
+     },
+     "2026-06": {
+      "planner": 54729,
+      "yesterday": 54228,
+      "fixed_skip": 48116,
+      "fixed": 47605,
+      "perfect": 74992
+     },
+     "2026-07": {
+      "planner": 30849,
+      "yesterday": 27513,
+      "fixed_skip": 24834,
+      "fixed": -428,
+      "perfect": 46793
+     },
+     "2026-08": {
+      "planner": 91103,
+      "yesterday": 88404,
+      "fixed_skip": 75696,
+      "fixed": 75121,
+      "perfect": 116334
+     },
+     "2026-09": {
+      "planner": 23481,
+      "yesterday": 22885,
+      "fixed_skip": 17995,
+      "fixed": 578,
+      "perfect": 55978
+     },
+     "2026-10": {
+      "planner": 147827,
+      "yesterday": 156398,
+      "fixed_skip": 124893,
+      "fixed": 79668,
+      "perfect": 177773
+     },
+     "2026-11": {
+      "planner": 557,
+      "yesterday": -5447,
+      "fixed_skip": -1752,
+      "fixed": -171875,
+      "perfect": 8703
+     }
+    }
+   },
+   "TH_SP15_GEN-APND": {
+    "battery": {
+     "power_mw": 100.0,
+     "energy_mwh": 400.0,
+     "efficiency": 0.85,
+     "wear": 20.0,
+     "cycles_per_day": 1.0
+    },
+    "setting": {
+     "half_life": 1,
+     "weekend": 1.0,
+     "margin": 0.0
+    },
+    "fixed_hours": [
+     10,
+     18
+    ],
+    "tuning_days": 369,
+    "skipped_days": 0,
+    "days": 760,
+    "first": "2024-11-01",
+    "last": "2026-11-30",
+    "dollars": {
+     "planner": 4273191,
+     "yesterday": 4205066,
+     "fixed_skip": 3989080,
+     "fixed": 3871692,
+     "perfect": 4765823
+    },
+    "capture": {
+     "planner": 0.8966,
+     "yesterday": 0.8823,
+     "fixed_skip": 0.837,
+     "fixed": 0.8124,
+     "perfect": 1.0
+    },
+    "capture_interval": {
+     "planner": [
+      0.8662,
+      0.9221
+     ],
+     "yesterday": [
+      0.8525,
+      0.9081
+     ],
+     "fixed_skip": [
+      0.8009,
+      0.8679
+     ],
+     "fixed": [
+      0.7554,
+      0.8582
+     ]
+    },
+    "planner_lead_interval": {
+     "yesterday": [
+      -0.0024,
+      0.0318
+     ],
+     "fixed_skip": [
+      0.0379,
+      0.0829
+     ],
+     "fixed": [
+      0.0535,
+      0.125
+     ]
+    },
+    "losing_days": {
+     "planner": 95,
+     "yesterday": 81,
+     "fixed_skip": 61,
+     "fixed": 163,
+     "perfect": 0
+    },
+    "idle_days": {
+     "planner": 82,
+     "yesterday": 111,
+     "fixed_skip": 162,
+     "fixed": 0,
+     "perfect": 111
+    },
+    "cycles_per_day": {
+     "planner": 0.839,
+     "yesterday": 0.795,
+     "fixed_skip": 0.787,
+     "fixed": 1.0,
+     "perfect": 0.794
+    },
+    "forecast_mean_abs_error": 6.46,
+    "monthly_dollars": {
+     "2024-11": {
+      "planner": 250279,
+      "yesterday": 249052,
+      "fixed_skip": 238662,
+      "fixed": 246824,
+      "perfect": 265012
+     },
+     "2024-12": {
+      "planner": 51124,
+      "yesterday": 51660,
+      "fixed_skip": 37648,
+      "fixed": 45868,
+      "perfect": 87577
+     },
+     "2025-01": {
+      "planner": 269283,
+      "yesterday": 265452,
+      "fixed_skip": 260779,
+      "fixed": 259503,
+      "perfect": 280545
+     },
+     "2025-02": {
+      "planner": 419440,
+      "yesterday": 411461,
+      "fixed_skip": 408545,
+      "fixed": 411446,
+      "perfect": 429068
+     },
+     "2025-03": {
+      "planner": 509850,
+      "yesterday": 477250,
+      "fixed_skip": 451246,
+      "fixed": 495392,
+      "perfect": 520200
+     },
+     "2025-04": {
+      "planner": 366697,
+      "yesterday": 366514,
+      "fixed_skip": 361185,
+      "fixed": 361185,
+      "perfect": 376017
+     },
+     "2025-05": {
+      "planner": 295999,
+      "yesterday": 294412,
+      "fixed_skip": 278393,
+      "fixed": 278393,
+      "perfect": 307729
+     },
+     "2025-06": {
+      "planner": 208206,
+      "yesterday": 200607,
+      "fixed_skip": 181582,
+      "fixed": 189599,
+      "perfect": 216735
+     },
+     "2025-07": {
+      "planner": 67253,
+      "yesterday": 67685,
+      "fixed_skip": 55646,
+      "fixed": 54457,
+      "perfect": 85383
+     },
+     "2025-08": {
+      "planner": 64883,
+      "yesterday": 68439,
+      "fixed_skip": 57181,
+      "fixed": 48572,
+      "perfect": 85637
+     },
+     "2025-09": {
+      "planner": 72124,
+      "yesterday": 58930,
+      "fixed_skip": 49651,
+      "fixed": 70070,
+      "perfect": 101456
+     },
+     "2025-10": {
+      "planner": 218346,
+      "yesterday": 211128,
+      "fixed_skip": 205409,
+      "fixed": 221587,
+      "perfect": 239583
+     },
+     "2025-11": {
+      "planner": 77009,
+      "yesterday": 78699,
+      "fixed_skip": 82365,
+      "fixed": 38944,
+      "perfect": 116418
+     },
+     "2025-12": {
+      "planner": -3281,
+      "yesterday": 5123,
+      "fixed_skip": 7111,
+      "fixed": -101028,
+      "perfect": 16330
+     },
+     "2026-01": {
+      "planner": 32660,
+      "yesterday": 38027,
+      "fixed_skip": 38910,
+      "fixed": -20843,
+      "perfect": 55169
+     },
+     "2026-02": {
+      "planner": 32304,
+      "yesterday": 49368,
+      "fixed_skip": 51345,
+      "fixed": 29985,
+      "perfect": 77704
+     },
+     "2026-03": {
+      "planner": 185426,
+      "yesterday": 191658,
+      "fixed_skip": 192725,
+      "fixed": 185411,
+      "perfect": 198849
+     },
+     "2026-04": {
+      "planner": 149597,
+      "yesterday": 149129,
+      "fixed_skip": 141836,
+      "fixed": 149173,
+      "perfect": 167609
+     },
+     "2026-05": {
+      "planner": 172948,
+      "yesterday": 173548,
+      "fixed_skip": 153347,
+      "fixed": 153347,
+      "perfect": 180419
+     },
+     "2026-06": {
+      "planner": 130035,
+      "yesterday": 125002,
+      "fixed_skip": 109994,
+      "fixed": 114614,
+      "perfect": 140017
+     },
+     "2026-07": {
+      "planner": 71394,
+      "yesterday": 70891,
+      "fixed_skip": 65826,
+      "fixed": 49056,
+      "perfect": 82390
+     },
+     "2026-08": {
+      "planner": 177000,
+      "yesterday": 178381,
+      "fixed_skip": 162660,
+      "fixed": 154351,
+      "perfect": 192865
+     },
+     "2026-09": {
+      "planner": 109569,
+      "yesterday": 97372,
+      "fixed_skip": 99309,
+      "fixed": 105391,
+      "perfect": 120462
+     },
+     "2026-10": {
+      "planner": 197248,
+      "yesterday": 206718,
+      "fixed_skip": 186510,
+      "fixed": 181067,
+      "perfect": 252523
+     },
+     "2026-11": {
+      "planner": 147799,
+      "yesterday": 118561,
+      "fixed_skip": 111218,
+      "fixed": 149328,
+      "perfect": 170129
+     }
+    }
+   }
+  },
+  "no wear cost": {
+   "TH_NP15_GEN-APND": {
+    "battery": {
+     "power_mw": 100.0,
+     "energy_mwh": 400.0,
+     "efficiency": 0.85,
+     "wear": 0,
+     "cycles_per_day": 1.0
+    },
+    "setting": {
+     "half_life": 2,
+     "weekend": 1.0,
+     "margin": 0.0
+    },
+    "fixed_hours": [
+     10,
+     18
+    ],
+    "tuning_days": 369,
+    "skipped_days": 0,
+    "days": 760,
+    "first": "2024-11-01",
+    "last": "2026-11-30",
+    "dollars": {
+     "planner": 6574731,
+     "yesterday": 6427873,
+     "fixed_skip": 6180408,
+     "fixed": 6255781,
+     "perfect": 6982925
+    },
+    "capture": {
+     "planner": 0.9415,
+     "yesterday": 0.9205,
+     "fixed_skip": 0.8851,
+     "fixed": 0.8959,
+     "perfect": 1.0
+    },
+    "capture_interval": {
+     "planner": [
+      0.9234,
+      0.9548
+     ],
+     "yesterday": [
+      0.898,
+      0.9369
+     ],
+     "fixed_skip": [
+      0.8618,
+      0.9044
+     ],
+     "fixed": [
+      0.8737,
+      0.9135
+     ]
+    },
+    "planner_lead_interval": {
+     "yesterday": [
+      0.013,
+      0.0302
+     ],
+     "fixed_skip": [
+      0.0444,
+      0.0695
+     ],
+     "fixed": [
+      0.0355,
+      0.0571
+     ]
+    },
+    "losing_days": {
+     "planner": 35,
+     "yesterday": 44,
+     "fixed_skip": 32,
+     "fixed": 49,
+     "perfect": 0
+    },
+    "idle_days": {
+     "planner": 0,
+     "yesterday": 2,
+     "fixed_skip": 49,
+     "fixed": 0,
+     "perfect": 2
+    },
+    "cycles_per_day": {
+     "planner": 0.996,
+     "yesterday": 0.988,
+     "fixed_skip": 0.936,
+     "fixed": 1.0,
+     "perfect": 0.987
+    },
+    "forecast_mean_abs_error": 6.12,
+    "monthly_dollars": {
+     "2024-11": {
+      "planner": 124292,
+      "yesterday": 116824,
+      "fixed_skip": 97526,
+      "fixed": 104008,
+      "perfect": 148860
+     },
+     "2024-12": {
+      "planner": 92334,
+      "yesterday": 83660,
+      "fixed_skip": 74942,
+      "fixed": 74163,
+      "perfect": 106640
+     },
+     "2025-01": {
+      "planner": 283663,
+      "yesterday": 277598,
+      "fixed_skip": 262353,
+      "fixed": 269348,
+      "perfect": 289981
+     },
+     "2025-02": {
+      "planner": 352009,
+      "yesterday": 331828,
+      "fixed_skip": 317130,
+      "fixed": 329239,
+      "perfect": 386824
+     },
+     "2025-03": {
+      "planner": 532641,
+      "yesterday": 518794,
+      "fixed_skip": 493077,
+      "fixed": 493077,
+      "perfect": 551130
+     },
+     "2025-04": {
+      "planner": 515039,
+      "yesterday": 515354,
+      "fixed_skip": 495324,
+      "fixed": 495324,
+      "perfect": 521294
+     },
+     "2025-05": {
+      "planner": 426829,
+      "yesterday": 427548,
+      "fixed_skip": 423378,
+      "fixed": 423378,
+      "perfect": 436281
+     },
+     "2025-06": {
+      "planner": 314933,
+      "yesterday": 314943,
+      "fixed_skip": 312744,
+      "fixed": 312744,
+      "perfect": 329414
+     },
+     "2025-07": {
+      "planner": 227350,
+      "yesterday": 226394,
+      "fixed_skip": 222581,
+      "fixed": 222581,
+      "perfect": 236290
+     },
+     "2025-08": {
+      "planner": 238341,
+      "yesterday": 237694,
+      "fixed_skip": 228514,
+      "fixed": 228514,
+      "perfect": 246421
+     },
+     "2025-09": {
+      "planner": 196913,
+      "yesterday": 192852,
+      "fixed_skip": 185920,
+      "fixed": 190568,
+      "perfect": 211319
+     },
+     "2025-10": {
+      "planner": 180021,
+      "yesterday": 179062,
+      "fixed_skip": 173524,
+      "fixed": 173445,
+      "perfect": 196127
+     },
+     "2025-11": {
+      "planner": 87674,
+      "yesterday": 88741,
+      "fixed_skip": 68073,
+      "fixed": 60272,
+      "perfect": 130247
+     },
+     "2025-12": {
+      "planner": 75253,
+      "yesterday": 69571,
+      "fixed_skip": 67870,
+      "fixed": 67031,
+      "perfect": 97129
+     },
+     "2026-01": {
+      "planner": 208115,
+      "yesterday": 194008,
+      "fixed_skip": 197348,
+      "fixed": 199074,
+      "perfect": 215779
+     },
+     "2026-02": {
+      "planner": 158392,
+      "yesterday": 141787,
+      "fixed_skip": 128810,
+      "fixed": 148602,
+      "perfect": 168149
+     },
+     "2026-03": {
+      "planner": 405936,
+      "yesterday": 400692,
+      "fixed_skip": 402480,
+      "fixed": 402480,
+      "perfect": 419514
+     },
+     "2026-04": {
+      "planner": 305517,
+      "yesterday": 296368,
+      "fixed_skip": 272773,
+      "fixed": 284869,
+      "perfect": 316229
+     },
+     "2026-05": {
+      "planner": 287036,
+      "yesterday": 288118,
+      "fixed_skip": 277191,
+      "fixed": 282393,
+      "perfect": 303919
+     },
+     "2026-06": {
+      "planner": 293703,
+      "yesterday": 293451,
+      "fixed_skip": 287605,
+      "fixed": 287605,
+      "perfect": 305336
+     },
+     "2026-07": {
+      "planner": 254066,
+      "yesterday": 252368,
+      "fixed_skip": 247572,
+      "fixed": 247572,
+      "perfect": 262321
+     },
+     "2026-08": {
+      "planner": 331721,
+      "yesterday": 329758,
+      "fixed_skip": 323121,
+      "fixed": 323121,
+      "perfect": 346954
+     },
+     "2026-09": {
+      "planner": 240336,
+      "yesterday": 230202,
+      "fixed_skip": 232556,
+      "fixed": 240578,
+      "perfect": 257579
+     },
+     "2026-10": {
+      "planner": 366116,
+      "yesterday": 358914,
+      "fixed_skip": 323056,
+      "fixed": 327668,
+      "perfect": 375752
+     },
+     "2026-11": {
+      "planner": 76502,
+      "yesterday": 61345,
+      "fixed_skip": 64938,
+      "fixed": 68125,
+      "perfect": 123435
+     }
+    }
+   },
+   "TH_SP15_GEN-APND": {
+    "battery": {
+     "power_mw": 100.0,
+     "energy_mwh": 400.0,
+     "efficiency": 0.85,
+     "wear": 0,
+     "cycles_per_day": 1.0
+    },
+    "setting": {
+     "half_life": 2,
+     "weekend": 0.25,
+     "margin": 0.0
+    },
+    "fixed_hours": [
+     10,
+     18
+    ],
+    "tuning_days": 369,
+    "skipped_days": 0,
+    "days": 760,
+    "first": "2024-11-01",
+    "last": "2026-11-30",
+    "dollars": {
+     "planner": 10165288,
+     "yesterday": 10079019,
+     "fixed_skip": 9938518,
+     "fixed": 9951692,
+     "perfect": 10363664
+    },
+    "capture": {
+     "planner": 0.9809,
+     "yesterday": 0.9725,
+     "fixed_skip": 0.959,
+     "fixed": 0.9602,
+     "perfect": 1.0
+    },
+    "capture_interval": {
+     "planner": [
+      0.9771,
+      0.9843
+     ],
+     "yesterday": [
+      0.967,
+      0.9776
+     ],
+     "fixed_skip": [
+      0.9526,
+      0.9648
+     ],
+     "fixed": [
+      0.9543,
+      0.9656
+     ]
+    },
+    "planner_lead_interval": {
+     "yesterday": [
+      0.0049,
+      0.0123
+     ],
+     "fixed_skip": [
+      0.0175,
+      0.0262
+     ],
+     "fixed": [
+      0.0166,
+      0.0245
+     ]
+    },
+    "losing_days": {
+     "planner": 6,
+     "yesterday": 9,
+     "fixed_skip": 4,
+     "fixed": 6,
+     "perfect": 0
+    },
+    "idle_days": {
+     "planner": 0,
+     "yesterday": 0,
+     "fixed_skip": 6,
+     "fixed": 0,
+     "perfect": 0
+    },
+    "cycles_per_day": {
+     "planner": 1.0,
+     "yesterday": 0.999,
+     "fixed_skip": 0.992,
+     "fixed": 1.0,
+     "perfect": 0.999
+    },
+    "forecast_mean_abs_error": 6.55,
+    "monthly_dollars": {
+     "2024-11": {
+      "planner": 491108,
+      "yesterday": 491339,
+      "fixed_skip": 486824,
+      "fixed": 486824,
+      "perfect": 497329
+     },
+     "2024-12": {
+      "planner": 300346,
+      "yesterday": 298665,
+      "fixed_skip": 293868,
+      "fixed": 293868,
+      "perfect": 302680
+     },
+     "2025-01": {
+      "planner": 515383,
+      "yesterday": 508347,
+      "fixed_skip": 507503,
+      "fixed": 507503,
+      "perfect": 519535
+     },
+     "2025-02": {
+      "planner": 644317,
+      "yesterday": 636196,
+      "fixed_skip": 635446,
+      "fixed": 635446,
+      "perfect": 647878
+     },
+     "2025-03": {
+      "planner": 757888,
+      "yesterday": 749142,
+      "fixed_skip": 743392,
+      "fixed": 743392,
+      "perfect": 764762
+     },
+     "2025-04": {
+      "planner": 604901,
+      "yesterday": 606514,
+      "fixed_skip": 601185,
+      "fixed": 601185,
+      "perfect": 616017
+     },
+     "2025-05": {
+      "planner": 544181,
+      "yesterday": 544014,
+      "fixed_skip": 526393,
+      "fixed": 526393,
+      "perfect": 555596
+     },
+     "2025-06": {
+      "planner": 448944,
+      "yesterday": 445561,
+      "fixed_skip": 429599,
+      "fixed": 429599,
+      "perfect": 455869
+     },
+     "2025-07": {
+      "planner": 313599,
+      "yesterday": 312930,
+      "fixed_skip": 302457,
+      "fixed": 302457,
+      "perfect": 319460
+     },
+     "2025-08": {
+      "planner": 311365,
+      "yesterday": 308763,
+      "fixed_skip": 296572,
+      "fixed": 296572,
+      "perfect": 313959
+     },
+     "2025-09": {
+      "planner": 314830,
+      "yesterday": 310387,
+      "fixed_skip": 310070,
+      "fixed": 310070,
+      "perfect": 324890
+     },
+     "2025-10": {
+      "planner": 474999,
+      "yesterday": 474516,
+      "fixed_skip": 469587,
+      "fixed": 469587,
+      "perfect": 481206
+     },
+     "2025-11": {
+      "planner": 282831,
+      "yesterday": 269909,
+      "fixed_skip": 274254,
+      "fixed": 278944,
+      "perfect": 300390
+     },
+     "2025-12": {
+      "planner": 146193,
+      "yesterday": 144884,
+      "fixed_skip": 145311,
+      "fixed": 146972,
+      "perfect": 158529
+     },
+     "2026-01": {
+      "planner": 229936,
+      "yesterday": 220054,
+      "fixed_skip": 226501,
+      "fixed": 227157,
+      "perfect": 234588
+     },
+     "2026-02": {
+      "planner": 255782,
+      "yesterday": 245715,
+      "fixed_skip": 247817,
+      "fixed": 253985,
+      "perfect": 258586
+     },
+     "2026-03": {
+      "planner": 433502,
+      "yesterday": 433550,
+      "fixed_skip": 433411,
+      "fixed": 433411,
+      "perfect": 440016
+     },
+     "2026-04": {
+      "planner": 396047,
+      "yesterday": 387010,
+      "fixed_skip": 389173,
+      "fixed": 389173,
+      "perfect": 407472
+     },
+     "2026-05": {
+      "planner": 419002,
+      "yesterday": 421548,
+      "fixed_skip": 401347,
+      "fixed": 401347,
+      "perfect": 428419
+     },
+     "2026-06": {
+      "planner": 370911,
+      "yesterday": 367318,
+      "fixed_skip": 354614,
+      "fixed": 354614,
+      "perfect": 378186
+     },
+     "2026-07": {
+      "planner": 306724,
+      "yesterday": 304628,
+      "fixed_skip": 297056,
+      "fixed": 297056,
+      "perfect": 312329
+     },
+     "2026-08": {
+      "planner": 422557,
+      "yesterday": 420186,
+      "fixed_skip": 402351,
+      "fixed": 402351,
+      "perfect": 427405
+     },
+     "2026-09": {
+      "planner": 350805,
+      "yesterday": 345600,
+      "fixed_skip": 345391,
+      "fixed": 345391,
+      "perfect": 354143
+     },
+     "2026-10": {
+      "planner": 438473,
+      "yesterday": 444162,
+      "fixed_skip": 429067,
+      "fixed": 429067,
+      "perfect": 463338
+     },
+     "2026-11": {
+      "planner": 390667,
+      "yesterday": 388082,
+      "fixed_skip": 389328,
+      "fixed": 389328,
+      "perfect": 401081
+     }
+    }
+   }
+  },
+  "double wear cost": {
+   "TH_NP15_GEN-APND": {
+    "battery": {
+     "power_mw": 100.0,
+     "energy_mwh": 400.0,
+     "efficiency": 0.85,
+     "wear": 40,
+     "cycles_per_day": 1.0
+    },
+    "setting": {
+     "half_life": 0.25,
+     "weekend": 1.0,
+     "margin": 0.0
+    },
+    "fixed_hours": [
+     12,
+     23
+    ],
+    "tuning_days": 369,
+    "skipped_days": 0,
+    "days": 760,
+    "first": "2024-11-01",
+    "last": "2026-11-30",
+    "dollars": {
+     "planner": 189843,
+     "yesterday": 194464,
+     "fixed_skip": 4954,
+     "fixed": -1887720,
+     "perfect": 508881
+    },
+    "capture": {
+     "planner": 0.3731,
+     "yesterday": 0.3821,
+     "fixed_skip": 0.0097,
+     "fixed": -3.7096,
+     "perfect": 1.0
+    },
+    "capture_interval": {
+     "planner": [
+      0.1069,
+      0.5527
+     ],
+     "yesterday": [
+      0.103,
+      0.5617
+     ],
+     "fixed_skip": [
+      -0.0305,
+      0.0517
+     ],
+     "fixed": [
+      -6.67,
+      -2.3353
+     ]
+    },
+    "planner_lead_interval": {
+     "yesterday": [
+      -0.0434,
+      0.0267
+     ],
+     "fixed_skip": [
+      0.1223,
+      0.5361
+     ],
+     "fixed": [
+      2.8117,
+      6.8738
+     ]
+    },
+    "losing_days": {
+     "planner": 71,
+     "yesterday": 73,
+     "fixed_skip": 25,
+     "fixed": 720,
+     "perfect": 0
+    },
+    "idle_days": {
+     "planner": 622,
+     "yesterday": 619,
+     "fixed_skip": 720,
+     "fixed": 0,
+     "perfect": 619
+    },
+    "cycles_per_day": {
+     "planner": 0.112,
+     "yesterday": 0.113,
+     "fixed_skip": 0.013,
+     "fixed": 0.25,
+     "perfect": 0.113
+    },
+    "forecast_mean_abs_error": 5.61,
+    "monthly_dollars": {
+     "2024-11": {
+      "planner": 0,
+      "yesterday": 0,
+      "fixed_skip": 0,
+      "fixed": -106101,
+      "perfect": 0
+     },
+     "2024-12": {
+      "planner": 0,
+      "yesterday": 0,
+      "fixed_skip": 0,
+      "fixed": -110384,
+      "perfect": 0
+     },
+     "2025-01": {
+      "planner": -487,
+      "yesterday": -816,
+      "fixed_skip": -1702,
+      "fixed": -60443,
+      "perfect": 5765
+     },
+     "2025-02": {
+      "planner": 10675,
+      "yesterday": 7911,
+      "fixed_skip": -2721,
+      "fixed": -48069,
+      "perfect": 50705
+     },
+     "2025-03": {
+      "planner": 67015,
+      "yesterday": 73704,
+      "fixed_skip": 11074,
+      "fixed": -6490,
+      "perfect": 127907
+     },
+     "2025-04": {
+      "planner": 46470,
+      "yesterday": 47253,
+      "fixed_skip": 3962,
+      "fixed": -5622,
+      "perfect": 75718
+     },
+     "2025-05": {
+      "planner": -11776,
+      "yesterday": -11658,
+      "fixed_skip": -3418,
+      "fixed": -36788,
+      "perfect": 24611
+     },
+     "2025-06": {
+      "planner": -5057,
+      "yesterday": -5402,
+      "fixed_skip": -294,
+      "fixed": -65426,
+      "perfect": 5753
+     },
+     "2025-07": {
+      "planner": -1693,
+      "yesterday": -1693,
+      "fixed_skip": 0,
+      "fixed": -93348,
+      "perfect": 110
+     },
+     "2025-08": {
+      "planner": -486,
+      "yesterday": 658,
+      "fixed_skip": 0,
+      "fixed": -98795,
+      "perfect": 4552
+     },
+     "2025-09": {
+      "planner": -1875,
+      "yesterday": -4539,
+      "fixed_skip": 0,
+      "fixed": -99331,
+      "perfect": 3171
+     },
+     "2025-10": {
+      "planner": -424,
+      "yesterday": -424,
+      "fixed_skip": 0,
+      "fixed": -88278,
+      "perfect": 718
+     },
+     "2025-11": {
+      "planner": 0,
+      "yesterday": 0,
+      "fixed_skip": 0,
+      "fixed": -112799,
+      "perfect": 0
+     },
+     "2025-12": {
+      "planner": 0,
+      "yesterday": 0,
+      "fixed_skip": 0,
+      "fixed": -113341,
+      "perfect": 0
+     },
+     "2026-01": {
+      "planner": 0,
+      "yesterday": 0,
+      "fixed_skip": 0,
+      "fixed": -83720,
+      "perfect": 0
+     },
+     "2026-02": {
+      "planner": 0,
+      "yesterday": 0,
+      "fixed_skip": 0,
+      "fixed": -79050,
+      "perfect": 0
+     },
+     "2026-03": {
+      "planner": -2332,
+      "yesterday": -238,
+      "fixed_skip": -1741,
+      "fixed": -45031,
+      "perfect": 38977
+     },
+     "2026-04": {
+      "planner": -4374,
+      "yesterday": -5005,
+      "fixed_skip": -205,
+      "fixed": -51117,
+      "perfect": 3339
+     },
+     "2026-05": {
+      "planner": -1100,
+      "yesterday": -1100,
+      "fixed_skip": 0,
+      "fixed": -62310,
+      "perfect": 961
+     },
+     "2026-06": {
+      "planner": -8009,
+      "yesterday": -8009,
+      "fixed_skip": 0,
+      "fixed": -58933,
+      "perfect": 2362
+     },
+     "2026-07": {
+      "planner": -1224,
+      "yesterday": -1224,
+      "fixed_skip": 0,
+      "fixed": -86277,
+      "perfect": 4619
+     },
+     "2026-08": {
+      "planner": 4631,
+      "yesterday": 5369,
+      "fixed_skip": 0,
+      "fixed": -90164,
+      "perfect": 25638
+     },
+     "2026-09": {
+      "planner": 4221,
+      "yesterday": 4221,
+      "fixed_skip": 0,
+      "fixed": -85571,
+      "perfect": 26313
+     },
+     "2026-10": {
+      "planner": 95668,
+      "yesterday": 95456,
+      "fixed_skip": 0,
+      "fixed": -84497,
+      "perfect": 107662
+     },
+     "2026-11": {
+      "planner": 0,
+      "yesterday": 0,
+      "fixed_skip": 0,
+      "fixed": -115835,
+      "perfect": 0
+     }
+    }
+   },
+   "TH_SP15_GEN-APND": {
+    "battery": {
+     "power_mw": 100.0,
+     "energy_mwh": 400.0,
+     "efficiency": 0.85,
+     "wear": 40,
+     "cycles_per_day": 1.0
+    },
+    "setting": {
+     "half_life": 0.25,
+     "weekend": 0.25,
+     "margin": 0.0
+    },
+    "fixed_hours": [
+     10,
+     18
+    ],
+    "tuning_days": 369,
+    "skipped_days": 0,
+    "days": 760,
+    "first": "2024-11-01",
+    "last": "2026-11-30",
+    "dollars": {
+     "planner": 815279,
+     "yesterday": 809233,
+     "fixed_skip": 703759,
+     "fixed": -2208308,
+     "perfect": 1319124
+    },
+    "capture": {
+     "planner": 0.618,
+     "yesterday": 0.6135,
+     "fixed_skip": 0.5335,
+     "fixed": -1.6741,
+     "perfect": 1.0
+    },
+    "capture_interval": {
+     "planner": [
+      0.4656,
+      0.7171
+     ],
+     "yesterday": [
+      0.4583,
+      0.7139
+     ],
+     "fixed_skip": [
+      0.3703,
+      0.6439
+     ],
+     "fixed": [
+      -3.1041,
+      -0.8377
+     ]
+    },
+    "planner_lead_interval": {
+     "yesterday": [
+      -0.0024,
+      0.013
+     ],
+     "fixed_skip": [
+      0.0456,
+      0.1274
+     ],
+     "fixed": [
+      1.5197,
+      3.6053
+     ]
+    },
+    "losing_days": {
+     "planner": 108,
+     "yesterday": 109,
+     "fixed_skip": 68,
+     "fixed": 549,
+     "perfect": 0
+    },
+    "idle_days": {
+     "planner": 459,
+     "yesterday": 458,
+     "fixed_skip": 548,
+     "fixed": 0,
+     "perfect": 459
+    },
+    "cycles_per_day": {
+     "planner": 0.307,
+     "yesterday": 0.31,
+     "fixed_skip": 0.279,
+     "fixed": 1.0,
+     "perfect": 0.309
+    },
+    "forecast_mean_abs_error": 6.16,
+    "monthly_dollars": {
+     "2024-11": {
+      "planner": 48042,
+      "yesterday": 45176,
+      "fixed_skip": 44188,
+      "fixed": 6824,
+      "perfect": 75124
+     },
+     "2024-12": {
+      "planner": -18847,
+      "yesterday": -20065,
+      "fixed_skip": -19102,
+      "fixed": -202132,
+      "perfect": 6112
+     },
+     "2025-01": {
+      "planner": 80183,
+      "yesterday": 80190,
+      "fixed_skip": 73172,
+      "fixed": 11503,
+      "perfect": 98792
+     },
+     "2025-02": {
+      "planner": 195768,
+      "yesterday": 197342,
+      "fixed_skip": 192299,
+      "fixed": 187446,
+      "perfect": 222222
+     },
+     "2025-03": {
+      "planner": 231392,
+      "yesterday": 231002,
+      "fixed_skip": 210844,
+      "fixed": 247392,
+      "perfect": 292091
+     },
+     "2025-04": {
+      "planner": 123835,
+      "yesterday": 123137,
+      "fixed_skip": 120688,
+      "fixed": 121185,
+      "perfect": 140980
+     },
+     "2025-05": {
+      "planner": 45080,
+      "yesterday": 44318,
+      "fixed_skip": 26120,
+      "fixed": 30393,
+      "perfect": 83036
+     },
+     "2025-06": {
+      "planner": 17704,
+      "yesterday": 17704,
+      "fixed_skip": 6998,
+      "fixed": -50401,
+      "perfect": 40213
+     },
+     "2025-07": {
+      "planner": -6214,
+      "yesterday": -6276,
+      "fixed_skip": 0,
+      "fixed": -193543,
+      "perfect": 3154
+     },
+     "2025-08": {
+      "planner": -5134,
+      "yesterday": -6022,
+      "fixed_skip": -2062,
+      "fixed": -199428,
+      "perfect": 6649
+     },
+     "2025-09": {
+      "planner": -6715,
+      "yesterday": -7107,
+      "fixed_skip": -11171,
+      "fixed": -169930,
+      "perfect": 3064
+     },
+     "2025-10": {
+      "planner": 28424,
+      "yesterday": 28684,
+      "fixed_skip": 27297,
+      "fixed": -26413,
+      "perfect": 46649
+     },
+     "2025-11": {
+      "planner": -9879,
+      "yesterday": -10027,
+      "fixed_skip": -7704,
+      "fixed": -201056,
+      "perfect": 27011
+     },
+     "2025-12": {
+      "planner": 0,
+      "yesterday": 0,
+      "fixed_skip": 0,
+      "fixed": -349028,
+      "perfect": 0
+     },
+     "2026-01": {
+      "planner": -566,
+      "yesterday": -566,
+      "fixed_skip": 0,
+      "fixed": -268843,
+      "perfect": 27
+     },
+     "2026-02": {
+      "planner": -1139,
+      "yesterday": -1114,
+      "fixed_skip": -986,
+      "fixed": -194015,
+      "perfect": 3751
+     },
+     "2026-03": {
+      "planner": 5207,
+      "yesterday": 5176,
+      "fixed_skip": -919,
+      "fixed": -62589,
+      "perfect": 16571
+     },
+     "2026-04": {
+      "planner": -5072,
+      "yesterday": -4009,
+      "fixed_skip": -4568,
+      "fixed": -90827,
+      "perfect": 7680
+     },
+     "2026-05": {
+      "planner": -337,
+      "yesterday": -1237,
+      "fixed_skip": -5601,
+      "fixed": -94653,
+      "perfect": 15739
+     },
+     "2026-06": {
+      "planner": -5876,
+      "yesterday": -5778,
+      "fixed_skip": 0,
+      "fixed": -125386,
+      "perfect": 4302
+     },
+     "2026-07": {
+      "planner": 4376,
+      "yesterday": 4339,
+      "fixed_skip": 1862,
+      "fixed": -198944,
+      "perfect": 9979
+     },
+     "2026-08": {
+      "planner": 36275,
+      "yesterday": 36136,
+      "fixed_skip": 13717,
+      "fixed": -93649,
+      "perfect": 54747
+     },
+     "2026-09": {
+      "planner": -16127,
+      "yesterday": -14508,
+      "fixed_skip": -12019,
+      "fixed": -134609,
+      "perfect": 22195
+     },
+     "2026-10": {
+      "planner": 90530,
+      "yesterday": 90373,
+      "fixed_skip": 69921,
+      "fixed": -66933,
+      "perfect": 116908
+     },
+     "2026-11": {
+      "planner": -15632,
+      "yesterday": -17634,
+      "fixed_skip": -19215,
+      "fixed": -90672,
+      "perfect": 22128
+     }
+    }
+   }
+  },
+  "two cycles a day": {
+   "TH_NP15_GEN-APND": {
+    "battery": {
+     "power_mw": 100.0,
+     "energy_mwh": 400.0,
+     "efficiency": 0.85,
+     "wear": 20.0,
+     "cycles_per_day": 2
+    },
+    "setting": {
+     "half_life": 1,
+     "weekend": 1.0,
+     "margin": 0.0
+    },
+    "fixed_hours": [
+     10,
+     18
+    ],
+    "tuning_days": 369,
+    "skipped_days": 0,
+    "days": 760,
+    "first": "2024-11-01",
+    "last": "2026-11-30",
+    "dollars": {
+     "planner": 1682017,
+     "yesterday": 1661536,
+     "fixed_skip": 1412925,
+     "fixed": 175781,
+     "perfect": 2235764
+    },
+    "capture": {
+     "planner": 0.7523,
+     "yesterday": 0.7432,
+     "fixed_skip": 0.632,
+     "fixed": 0.0786,
+     "perfect": 1.0
+    },
+    "capture_interval": {
+     "planner": [
+      0.6791,
+      0.8055
+     ],
+     "yesterday": [
+      0.6696,
+      0.7976
+     ],
+     "fixed_skip": [
+      0.5509,
+      0.6949
+     ],
+     "fixed": [
+      -0.2675,
+      0.3181
+     ]
+    },
+    "planner_lead_interval": {
+     "yesterday": [
+      -0.0148,
+      0.036
+     ],
+     "fixed_skip": [
+      0.0828,
+      0.162
+     ],
+     "fixed": [
+      0.4657,
+      0.9738
+     ]
+    },
+    "losing_days": {
+     "planner": 118,
+     "yesterday": 116,
+     "fixed_skip": 80,
+     "fixed": 387,
+     "perfect": 0
+    },
+    "idle_days": {
+     "planner": 269,
+     "yesterday": 276,
+     "fixed_skip": 387,
+     "fixed": 0,
+     "perfect": 276
+    },
+    "cycles_per_day": {
+     "planner": 0.512,
+     "yesterday": 0.511,
+     "fixed_skip": 0.491,
+     "fixed": 1.0,
+     "perfect": 0.511
+    },
+    "forecast_mean_abs_error": 5.84,
+    "monthly_dollars": {
+     "2024-11": {
+      "planner": -1040,
+      "yesterday": -3964,
+      "fixed_skip": -2351,
+      "fixed": -135992,
+      "perfect": 7085
+     },
+     "2024-12": {
+      "planner": -331,
+      "yesterday": -580,
+      "fixed_skip": 0,
+      "fixed": -173837,
+      "perfect": 454
+     },
+     "2025-01": {
+      "planner": 60146,
+      "yesterday": 51072,
+      "fixed_skip": 38218,
+      "fixed": 21348,
+      "perfect": 78304
+     },
+     "2025-02": {
+      "planner": 138370,
+      "yesterday": 114590,
+      "fixed_skip": 97472,
+      "fixed": 105239,
+      "perfect": 180419
+     },
+     "2025-03": {
+      "planner": 279147,
+      "yesterday": 258160,
+      "fixed_skip": 221382,
+      "fixed": 245077,
+      "perfect": 313426
+     },
+     "2025-04": {
+      "planner": 276549,
+      "yesterday": 275345,
+      "fixed_skip": 255324,
+      "fixed": 255324,
+      "perfect": 281312
+     },
+     "2025-05": {
+      "planner": 179489,
+      "yesterday": 176075,
+      "fixed_skip": 172574,
+      "fixed": 175378,
+      "perfect": 189850
+     },
+     "2025-06": {
+      "planner": 77879,
+      "yesterday": 78516,
+      "fixed_skip": 68088,
+      "fixed": 72744,
+      "perfect": 99928
+     },
+     "2025-07": {
+      "planner": 23391,
+      "yesterday": 24492,
+      "fixed_skip": 12708,
+      "fixed": -25419,
+      "perfect": 40274
+     },
+     "2025-08": {
+      "planner": 21929,
+      "yesterday": 20049,
+      "fixed_skip": -1847,
+      "fixed": -19486,
+      "perfect": 41547
+     },
+     "2025-09": {
+      "planner": 14616,
+      "yesterday": 16065,
+      "fixed_skip": 2206,
+      "fixed": -49432,
+      "perfect": 42572
+     },
+     "2025-10": {
+      "planner": 2631,
+      "yesterday": 10385,
+      "fixed_skip": 2816,
+      "fixed": -74555,
+      "perfect": 29774
+     },
+     "2025-11": {
+      "planner": -3147,
+      "yesterday": -1004,
+      "fixed_skip": -3270,
+      "fixed": -179728,
+      "perfect": 11744
+     },
+     "2025-12": {
+      "planner": -5338,
+      "yesterday": -681,
+      "fixed_skip": 2041,
+      "fixed": -180969,
+      "perfect": 9579
+     },
+     "2026-01": {
+      "planner": 17290,
+      "yesterday": 19984,
+      "fixed_skip": 9047,
+      "fixed": -48926,
+      "perfect": 39862
+     },
+     "2026-02": {
+      "planner": -11018,
+      "yesterday": -3853,
+      "fixed_skip": -9627,
+      "fixed": -75398,
+      "perfect": 31392
+     },
+     "2026-03": {
+      "planner": 158749,
+      "yesterday": 161377,
+      "fixed_skip": 155443,
+      "fixed": 154480,
+      "perfect": 185832
+     },
+     "2026-04": {
+      "planner": 59382,
+      "yesterday": 69106,
+      "fixed_skip": 54086,
+      "fixed": 44869,
+      "perfect": 96508
+     },
+     "2026-05": {
+      "planner": 44778,
+      "yesterday": 52420,
+      "fixed_skip": 48833,
+      "fixed": 34393,
+      "perfect": 75330
+     },
+     "2026-06": {
+      "planner": 54729,
+      "yesterday": 54228,
+      "fixed_skip": 48116,
+      "fixed": 47605,
+      "perfect": 74992
+     },
+     "2026-07": {
+      "planner": 30849,
+      "yesterday": 27513,
+      "fixed_skip": 24834,
+      "fixed": -428,
+      "perfect": 46793
+     },
+     "2026-08": {
+      "planner": 91103,
+      "yesterday": 88404,
+      "fixed_skip": 75696,
+      "fixed": 75121,
+      "perfect": 116334
+     },
+     "2026-09": {
+      "planner": 23481,
+      "yesterday": 22885,
+      "fixed_skip": 17995,
+      "fixed": 578,
+      "perfect": 55978
+     },
+     "2026-10": {
+      "planner": 147827,
+      "yesterday": 156398,
+      "fixed_skip": 124893,
+      "fixed": 79668,
+      "perfect": 177773
+     },
+     "2026-11": {
+      "planner": 557,
+      "yesterday": -5447,
+      "fixed_skip": -1752,
+      "fixed": -171875,
+      "perfect": 8703
+     }
+    }
+   },
+   "TH_SP15_GEN-APND": {
+    "battery": {
+     "power_mw": 100.0,
+     "energy_mwh": 400.0,
+     "efficiency": 0.85,
+     "wear": 20.0,
+     "cycles_per_day": 2
+    },
+    "setting": {
+     "half_life": 1,
+     "weekend": 1.0,
+     "margin": 0.0
+    },
+    "fixed_hours": [
+     10,
+     18
+    ],
+    "tuning_days": 369,
+    "skipped_days": 0,
+    "days": 760,
+    "first": "2024-11-01",
+    "last": "2026-11-30",
+    "dollars": {
+     "planner": 4273191,
+     "yesterday": 4202830,
+     "fixed_skip": 3989080,
+     "fixed": 3871692,
+     "perfect": 4766178
+    },
+    "capture": {
+     "planner": 0.8966,
+     "yesterday": 0.8818,
+     "fixed_skip": 0.837,
+     "fixed": 0.8123,
+     "perfect": 1.0
+    },
+    "capture_interval": {
+     "planner": [
+      0.8662,
+      0.9221
+     ],
+     "yesterday": [
+      0.8522,
+      0.9081
+     ],
+     "fixed_skip": [
+      0.8009,
+      0.8679
+     ],
+     "fixed": [
+      0.7553,
+      0.858
+     ]
+    },
+    "planner_lead_interval": {
+     "yesterday": [
+      -0.002,
+      0.0322
+     ],
+     "fixed_skip": [
+      0.0379,
+      0.0829
+     ],
+     "fixed": [
+      0.0535,
+      0.125
+     ]
+    },
+    "losing_days": {
+     "planner": 95,
+     "yesterday": 81,
+     "fixed_skip": 61,
+     "fixed": 163,
+     "perfect": 0
+    },
+    "idle_days": {
+     "planner": 82,
+     "yesterday": 111,
+     "fixed_skip": 162,
+     "fixed": 0,
+     "perfect": 111
+    },
+    "cycles_per_day": {
+     "planner": 0.839,
+     "yesterday": 0.795,
+     "fixed_skip": 0.787,
+     "fixed": 1.0,
+     "perfect": 0.795
+    },
+    "forecast_mean_abs_error": 6.46,
+    "monthly_dollars": {
+     "2024-11": {
+      "planner": 250279,
+      "yesterday": 249052,
+      "fixed_skip": 238662,
+      "fixed": 246824,
+      "perfect": 265012
+     },
+     "2024-12": {
+      "planner": 51124,
+      "yesterday": 51660,
+      "fixed_skip": 37648,
+      "fixed": 45868,
+      "perfect": 87577
+     },
+     "2025-01": {
+      "planner": 269283,
+      "yesterday": 265452,
+      "fixed_skip": 260779,
+      "fixed": 259503,
+      "perfect": 280545
+     },
+     "2025-02": {
+      "planner": 419440,
+      "yesterday": 411461,
+      "fixed_skip": 408545,
+      "fixed": 411446,
+      "perfect": 429068
+     },
+     "2025-03": {
+      "planner": 509850,
+      "yesterday": 475014,
+      "fixed_skip": 451246,
+      "fixed": 495392,
+      "perfect": 520555
+     },
+     "2025-04": {
+      "planner": 366697,
+      "yesterday": 366514,
+      "fixed_skip": 361185,
+      "fixed": 361185,
+      "perfect": 376017
+     },
+     "2025-05": {
+      "planner": 295999,
+      "yesterday": 294412,
+      "fixed_skip": 278393,
+      "fixed": 278393,
+      "perfect": 307729
+     },
+     "2025-06": {
+      "planner": 208206,
+      "yesterday": 200607,
+      "fixed_skip": 181582,
+      "fixed": 189599,
+      "perfect": 216735
+     },
+     "2025-07": {
+      "planner": 67253,
+      "yesterday": 67685,
+      "fixed_skip": 55646,
+      "fixed": 54457,
+      "perfect": 85383
+     },
+     "2025-08": {
+      "planner": 64883,
+      "yesterday": 68439,
+      "fixed_skip": 57181,
+      "fixed": 48572,
+      "perfect": 85637
+     },
+     "2025-09": {
+      "planner": 72124,
+      "yesterday": 58930,
+      "fixed_skip": 49651,
+      "fixed": 70070,
+      "perfect": 101456
+     },
+     "2025-10": {
+      "planner": 218346,
+      "yesterday": 211128,
+      "fixed_skip": 205409,
+      "fixed": 221587,
+      "perfect": 239583
+     },
+     "2025-11": {
+      "planner": 77009,
+      "yesterday": 78699,
+      "fixed_skip": 82365,
+      "fixed": 38944,
+      "perfect": 116418
+     },
+     "2025-12": {
+      "planner": -3281,
+      "yesterday": 5123,
+      "fixed_skip": 7111,
+      "fixed": -101028,
+      "perfect": 16330
+     },
+     "2026-01": {
+      "planner": 32660,
+      "yesterday": 38027,
+      "fixed_skip": 38910,
+      "fixed": -20843,
+      "perfect": 55169
+     },
+     "2026-02": {
+      "planner": 32304,
+      "yesterday": 49368,
+      "fixed_skip": 51345,
+      "fixed": 29985,
+      "perfect": 77704
+     },
+     "2026-03": {
+      "planner": 185426,
+      "yesterday": 191658,
+      "fixed_skip": 192725,
+      "fixed": 185411,
+      "perfect": 198849
+     },
+     "2026-04": {
+      "planner": 149597,
+      "yesterday": 149129,
+      "fixed_skip": 141836,
+      "fixed": 149173,
+      "perfect": 167609
+     },
+     "2026-05": {
+      "planner": 172948,
+      "yesterday": 173548,
+      "fixed_skip": 153347,
+      "fixed": 153347,
+      "perfect": 180419
+     },
+     "2026-06": {
+      "planner": 130035,
+      "yesterday": 125002,
+      "fixed_skip": 109994,
+      "fixed": 114614,
+      "perfect": 140017
+     },
+     "2026-07": {
+      "planner": 71394,
+      "yesterday": 70891,
+      "fixed_skip": 65826,
+      "fixed": 49056,
+      "perfect": 82390
+     },
+     "2026-08": {
+      "planner": 177000,
+      "yesterday": 178381,
+      "fixed_skip": 162660,
+      "fixed": 154351,
+      "perfect": 192865
+     },
+     "2026-09": {
+      "planner": 109569,
+      "yesterday": 97372,
+      "fixed_skip": 99309,
+      "fixed": 105391,
+      "perfect": 120462
+     },
+     "2026-10": {
+      "planner": 197248,
+      "yesterday": 206718,
+      "fixed_skip": 186510,
+      "fixed": 181067,
+      "perfect": 252523
+     },
+     "2026-11": {
+      "planner": 147799,
+      "yesterday": 118561,
+      "fixed_skip": 111218,
+      "fixed": 149328,
+      "perfect": 170129
+     }
+    }
+   }
+  },
+  "two hour battery": {
+   "TH_NP15_GEN-APND": {
+    "battery": {
+     "power_mw": 100.0,
+     "energy_mwh": 200,
+     "efficiency": 0.85,
+     "wear": 20.0,
+     "cycles_per_day": 1.0
+    },
+    "setting": {
+     "half_life": 2,
+     "weekend": 1.0,
+     "margin": 0.0
+    },
+    "fixed_hours": [
+     11,
+     18
+    ],
+    "tuning_days": 369,
+    "skipped_days": 0,
+    "days": 760,
+    "first": "2024-11-01",
+    "last": "2026-11-30",
+    "dollars": {
+     "planner": 1148010,
+     "yesterday": 1143729,
+     "fixed_skip": 907409,
+     "fixed": 381649,
+     "perfect": 1464518
+    },
+    "capture": {
+     "planner": 0.7839,
+     "yesterday": 0.781,
+     "fixed_skip": 0.6196,
+     "fixed": 0.2606,
+     "perfect": 1.0
+    },
+    "capture_interval": {
+     "planner": [
+      0.7104,
+      0.8353
+     ],
+     "yesterday": [
+      0.7148,
+      0.8279
+     ],
+     "fixed_skip": [
+      0.5414,
+      0.6803
+     ],
+     "fixed": [
+      0.0103,
+      0.4306
+     ]
+    },
+    "planner_lead_interval": {
+     "yesterday": [
+      -0.0263,
+      0.0323
+     ],
+     "fixed_skip": [
+      0.1118,
+      0.2192
+     ],
+     "fixed": [
+      0.3844,
+      0.7267
+     ]
+    },
+    "losing_days": {
+     "planner": 113,
+     "yesterday": 102,
+     "fixed_skip": 79,
+     "fixed": 364,
+     "perfect": 0
+    },
+    "idle_days": {
+     "planner": 263,
+     "yesterday": 276,
+     "fixed_skip": 364,
+     "fixed": 0,
+     "perfect": 276
+    },
+    "cycles_per_day": {
+     "planner": 0.615,
+     "yesterday": 0.601,
+     "fixed_skip": 0.521,
+     "fixed": 1.0,
+     "perfect": 0.601
+    },
+    "forecast_mean_abs_error": 6.12,
+    "monthly_dollars": {
+     "2024-11": {
+      "planner": 0,
+      "yesterday": -2388,
+      "fixed_skip": -765,
+      "fixed": -57851,
+      "perfect": 4175
+     },
+     "2024-12": {
+      "planner": 0,
+      "yesterday": -580,
+      "fixed_skip": 0,
+      "fixed": -75754,
+      "perfect": 454
+     },
+     "2025-01": {
+      "planner": 49044,
+      "yesterday": 41196,
+      "fixed_skip": 27453,
+      "fixed": 21727,
+      "perfect": 57533
+     },
+     "2025-02": {
+      "planner": 95252,
+      "yesterday": 82406,
+      "fixed_skip": 65498,
+      "fixed": 76293,
+      "perfect": 112717
+     },
+     "2025-03": {
+      "planner": 169923,
+      "yesterday": 156074,
+      "fixed_skip": 122598,
+      "fixed": 131912,
+      "perfect": 181197
+     },
+     "2025-04": {
+      "planner": 156400,
+      "yesterday": 155479,
+      "fixed_skip": 132466,
+      "fixed": 132466,
+      "perfect": 158984
+     },
+     "2025-05": {
+      "planner": 112671,
+      "yesterday": 110177,
+      "fixed_skip": 81658,
+      "fixed": 82604,
+      "perfect": 118857
+     },
+     "2025-06": {
+      "planner": 67652,
+      "yesterday": 63145,
+      "fixed_skip": 30172,
+      "fixed": 32060,
+      "perfect": 75055
+     },
+     "2025-07": {
+      "planner": 21965,
+      "yesterday": 26544,
+      "fixed_skip": 9344,
+      "fixed": -10428,
+      "perfect": 33294
+     },
+     "2025-08": {
+      "planner": 19664,
+      "yesterday": 19952,
+      "fixed_skip": 8443,
+      "fixed": 8332,
+      "perfect": 36715
+     },
+     "2025-09": {
+      "planner": 13658,
+      "yesterday": 21090,
+      "fixed_skip": 18926,
+      "fixed": -704,
+      "perfect": 35292
+     },
+     "2025-10": {
+      "planner": -52,
+      "yesterday": 10956,
+      "fixed_skip": 8541,
+      "fixed": -21568,
+      "perfect": 21054
+     },
+     "2025-11": {
+      "planner": -3926,
+      "yesterday": -247,
+      "fixed_skip": 1523,
+      "fixed": -73306,
+      "perfect": 8581
+     },
+     "2025-12": {
+      "planner": -1432,
+      "yesterday": -311,
+      "fixed_skip": 1700,
+      "fixed": -83190,
+      "perfect": 6006
+     },
+     "2026-01": {
+      "planner": 9770,
+      "yesterday": 16654,
+      "fixed_skip": 7965,
+      "fixed": -20417,
+      "perfect": 28595
+     },
+     "2026-02": {
+      "planner": -7198,
+      "yesterday": -2238,
+      "fixed_skip": -2340,
+      "fixed": -30735,
+      "perfect": 19913
+     },
+     "2026-03": {
+      "planner": 102306,
+      "yesterday": 104006,
+      "fixed_skip": 105716,
+      "fixed": 101438,
+      "perfect": 113693
+     },
+     "2026-04": {
+      "planner": 39959,
+      "yesterday": 39307,
+      "fixed_skip": 28948,
+      "fixed": 22909,
+      "perfect": 57007
+     },
+     "2026-05": {
+      "planner": 30758,
+      "yesterday": 32811,
+      "fixed_skip": 23629,
+      "fixed": 14701,
+      "perfect": 46570
+     },
+     "2026-06": {
+      "planner": 38773,
+      "yesterday": 37060,
+      "fixed_skip": 18050,
+      "fixed": 20752,
+      "perfect": 47702
+     },
+     "2026-07": {
+      "planner": 29409,
+      "yesterday": 26478,
+      "fixed_skip": 13610,
+      "fixed": 5261,
+      "perfect": 38822
+     },
+     "2026-08": {
+      "planner": 80018,
+      "yesterday": 79036,
+      "fixed_skip": 75744,
+      "fixed": 75003,
+      "perfect": 90703
+     },
+     "2026-09": {
+      "planner": 25995,
+      "yesterday": 23621,
+      "fixed_skip": 21218,
+      "fixed": 20025,
+      "perfect": 40841
+     },
+     "2026-10": {
+      "planner": 98703,
+      "yesterday": 108158,
+      "fixed_skip": 107454,
+      "fixed": 89990,
+      "perfect": 124811
+     },
+     "2026-11": {
+      "planner": -1299,
+      "yesterday": -4659,
+      "fixed_skip": -141,
+      "fixed": -79873,
+      "perfect": 5946
+     }
+    }
+   },
+   "TH_SP15_GEN-APND": {
+    "battery": {
+     "power_mw": 100.0,
+     "energy_mwh": 200,
+     "efficiency": 0.85,
+     "wear": 20.0,
+     "cycles_per_day": 1.0
+    },
+    "setting": {
+     "half_life": 2,
+     "weekend": 0.5,
+     "margin": 0.0
+    },
+    "fixed_hours": [
+     11,
+     18
+    ],
+    "tuning_days": 369,
+    "skipped_days": 0,
+    "days": 760,
+    "first": "2024-11-01",
+    "last": "2026-11-30",
+    "dollars": {
+     "planner": 2424424,
+     "yesterday": 2382932,
+     "fixed_skip": 2076118,
+     "fixed": 2023418,
+     "perfect": 2714780
+    },
+    "capture": {
+     "planner": 0.893,
+     "yesterday": 0.8778,
+     "fixed_skip": 0.7647,
+     "fixed": 0.7453,
+     "perfect": 1.0
+    },
+    "capture_interval": {
+     "planner": [
+      0.863,
+      0.9182
+     ],
+     "yesterday": [
+      0.8512,
+      0.9019
+     ],
+     "fixed_skip": [
+      0.7252,
+      0.7994
+     ],
+     "fixed": [
+      0.6908,
+      0.7903
+     ]
+    },
+    "planner_lead_interval": {
+     "yesterday": [
+      -0.002,
+      0.0314
+     ],
+     "fixed_skip": [
+      0.0989,
+      0.1607
+     ],
+     "fixed": [
+      0.114,
+      0.1859
+     ]
+    },
+    "losing_days": {
+     "planner": 86,
+     "yesterday": 70,
+     "fixed_skip": 61,
+     "fixed": 157,
+     "perfect": 0
+    },
+    "idle_days": {
+     "planner": 70,
+     "yesterday": 111,
+     "fixed_skip": 156,
+     "fixed": 0,
+     "perfect": 111
+    },
+    "cycles_per_day": {
+     "planner": 0.89,
+     "yesterday": 0.833,
+     "fixed_skip": 0.795,
+     "fixed": 1.0,
+     "perfect": 0.833
+    },
+    "forecast_mean_abs_error": 6.66,
+    "monthly_dollars": {
+     "2024-11": {
+      "planner": 133700,
+      "yesterday": 130042,
+      "fixed_skip": 125220,
+      "fixed": 126912,
+      "perfect": 141526
+     },
+     "2024-12": {
+      "planner": 35986,
+      "yesterday": 34008,
+      "fixed_skip": 21995,
+      "fixed": 26474,
+      "perfect": 51392
+     },
+     "2025-01": {
+      "planner": 151883,
+      "yesterday": 151401,
+      "fixed_skip": 131404,
+      "fixed": 131270,
+      "perfect": 159471
+     },
+     "2025-02": {
+      "planner": 221925,
+      "yesterday": 215536,
+      "fixed_skip": 209266,
+      "fixed": 211694,
+      "perfect": 226933
+     },
+     "2025-03": {
+      "planner": 266210,
+      "yesterday": 253757,
+      "fixed_skip": 228222,
+      "fixed": 250386,
+      "perfect": 271809
+     },
+     "2025-04": {
+      "planner": 191855,
+      "yesterday": 190774,
+      "fixed_skip": 176535,
+      "fixed": 176535,
+      "perfect": 200768
+     },
+     "2025-05": {
+      "planner": 168064,
+      "yesterday": 166190,
+      "fixed_skip": 125660,
+      "fixed": 128438,
+      "perfect": 173404
+     },
+     "2025-06": {
+      "planner": 130858,
+      "yesterday": 127225,
+      "fixed_skip": 79453,
+      "fixed": 83145,
+      "perfect": 136552
+     },
+     "2025-07": {
+      "planner": 53846,
+      "yesterday": 53281,
+      "fixed_skip": 26412,
+      "fixed": 24425,
+      "perfect": 59770
+     },
+     "2025-08": {
+      "planner": 50435,
+      "yesterday": 53056,
+      "fixed_skip": 42196,
+      "fixed": 38731,
+      "perfect": 62745
+     },
+     "2025-09": {
+      "planner": 47871,
+      "yesterday": 35829,
+      "fixed_skip": 32921,
+      "fixed": 41803,
+      "perfect": 62442
+     },
+     "2025-10": {
+      "planner": 118786,
+      "yesterday": 110028,
+      "fixed_skip": 104546,
+      "fixed": 112988,
+      "perfect": 127709
+     },
+     "2025-11": {
+      "planner": 32097,
+      "yesterday": 37995,
+      "fixed_skip": 42368,
+      "fixed": 22382,
+      "perfect": 63102
+     },
+     "2025-12": {
+      "planner": 1670,
+      "yesterday": 3511,
+      "fixed_skip": 4027,
+      "fixed": -48878,
+      "perfect": 10348
+     },
+     "2026-01": {
+      "planner": 15450,
+      "yesterday": 24871,
+      "fixed_skip": 18147,
+      "fixed": -12373,
+      "perfect": 33751
+     },
+     "2026-02": {
+      "planner": 18839,
+      "yesterday": 26605,
+      "fixed_skip": 25517,
+      "fixed": 14319,
+      "perfect": 41928
+     },
+     "2026-03": {
+      "planner": 102565,
+      "yesterday": 103347,
+      "fixed_skip": 105051,
+      "fixed": 101516,
+      "perfect": 110261
+     },
+     "2026-04": {
+      "planner": 79054,
+      "yesterday": 76812,
+      "fixed_skip": 68477,
+      "fixed": 71704,
+      "perfect": 91241
+     },
+     "2026-05": {
+      "planner": 91003,
+      "yesterday": 90950,
+      "fixed_skip": 67620,
+      "fixed": 67620,
+      "perfect": 97680
+     },
+     "2026-06": {
+      "planner": 71635,
+      "yesterday": 70264,
+      "fixed_skip": 46962,
+      "fixed": 48861,
+      "perfect": 79790
+     },
+     "2026-07": {
+      "planner": 45195,
+      "yesterday": 43014,
+      "fixed_skip": 38722,
+      "fixed": 32220,
+      "perfect": 53483
+     },
+     "2026-08": {
+      "planner": 128155,
+      "yesterday": 128281,
+      "fixed_skip": 117431,
+      "fixed": 115547,
+      "perfect": 134757
+     },
+     "2026-09": {
+      "planner": 66870,
+      "yesterday": 61371,
+      "fixed_skip": 59623,
+      "fixed": 63267,
+      "perfect": 73270
+     },
+     "2026-10": {
+      "planner": 120009,
+      "yesterday": 127967,
+      "fixed_skip": 124063,
+      "fixed": 121572,
+      "perfect": 158321
+     },
+     "2026-11": {
+      "planner": 80465,
+      "yesterday": 66819,
+      "fixed_skip": 54280,
+      "fixed": 72860,
+      "perfect": 92327
+     }
+    }
+   }
+  }
+ }
+}
